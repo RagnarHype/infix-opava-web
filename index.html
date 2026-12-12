@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InFix – Instalatérství, údržba a úklid SVJ | Opava</title>
+  <meta name="description" content="InFix v Opavě – vodoinstalatérství, topenářství, drobná údržba a úklid společných prostor pro SVJ a bytové domy." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --card: #162032;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --border: rgba(148, 163, 184, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.9);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: #7dd3fc;
+    }
+
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.65rem;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    footer {
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">InFix</a>
+      <nav class="nav-links">
+        <a href="#sluzby">Služby</a>
+        <a href="#proc-infix">Proč InFix</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Opava a okolí</span>
+        <h1>Spolehlivé řemeslo, údržba a úklid SVJ bez zbytečných průtahů.</h1>
+        <p>
+          Pomáhám domácnostem, bytovým domům a společenstvím vlastníků jednotek (SVJ) v Opavě
+          s instalatérskými a topenářskými pracemi, drobnou údržbou i pravidelným úklidem společných prostor.
+        </p>
+        <a class="btn" href="#kontakt">Domluvit termín / poptávku</a>
+      </div>
+    </section>
+
+    <section id="sluzby">
+      <div class="container">
+        <h2>Služby</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Voda a topení</h3>
+            <p>
+              Opravy a výměny baterií, ventilů, sifonů, potrubí, radiátorů a termostatických hlavic.
+              Rychlé řešení běžných poruch i úprav rozvodů.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Úklid společných prostor SVJ</h3>
+            <p>
+              Pravidelný i jednorázový úklid chodeb, schodišť, vstupů a sklepních prostor
+              bytových domů s důrazem na čistotu a dochvilnost.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Hodinový manžel a údržba</h3>
+            <p>
+              Drobné opravy v bytě i domě, seřizování dveří a kování, montáže a běžná
+              provozní údržba podle domluvy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proc-infix">
+      <div class="container">
+        <h2>Proč spolupracovat s InFix</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Přímá domluva</h3>
+            <p>Jednáte přímo s řemeslníkem – jasná domluva rozsahu prací, termínu i ceny předem.</p>
+          </div>
+          <div class="card">
+            <h3>Místní znalost Opavy</h3>
+            <p>Rychlá dostupnost po Opavě a nejbližším okolí bez zdlouhavé logistiky.</p>
+          </div>
+          <div class="card">
+            <h3>Řádná fakturace</h3>
+            <p>Vystavuji doklady a faktury na IČO vhodné pro domácnosti, firmy i SVJ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="container">
+        <h2>Kontakt</h2>
+        <div class="contact-box">
+          <div>
+            <h3>Kontaktní údaje</h3>
+            <p><strong>Telefon:</strong> +420 777 032 016</p>
+            <p><strong>E-mail:</strong> info@infix-opava.cz</p>
+            <p><strong>Působnost:</strong> Opava a okolí</p>
+          </div>
+          <div>
+            <h3>Fakturační údaje</h3>
+            <p><strong>Provozovatel:</strong> Jakub Ulrich – InFix</p>
+            <p><strong>IČO:</strong> 19091010</p>
+            <p><strong>Město:</strong> Opava</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 InFix – Jakub Ulrich | IČO: 19091010 | Opava
+    </div>
+  </footer>
+</body>
+</html>

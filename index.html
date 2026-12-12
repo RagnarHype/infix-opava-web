@@ -39,18 +39,74 @@
     }
 
     .container {
-      max-width: 1060px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0 20px;
+    }
+
+    /* Horní lišta s akčním pruhem a plnější navigací */
+    .topbar {
+      background: var(--brand-dark);
+      color: #e2e8f0;
+      font-size: 0.86rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 0;
+      flex-wrap: wrap;
+    }
+
+    .topbar-promo {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .topbar-tag {
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .topbar-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: #cbd5e1;
+    }
+
+    .topbar-meta a {
+      color: #fdba74;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .topbar-meta a:hover {
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     header {
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(37, 48, 54, 0.04);
     }
 
     .nav {
@@ -58,7 +114,14 @@
       justify-content: space-between;
       align-items: center;
       padding: 12px 0;
-      gap: 16px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -89,6 +152,13 @@
       display: inline;
     }
 
+    .nav-area {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
     .nav-links {
       display: flex;
       align-items: center;
@@ -108,11 +178,39 @@
       color: var(--accent);
     }
 
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-phone {
+      color: var(--brand-dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-phone:hover {
+      border-color: var(--accent);
+      color: var(--accent-hover);
+    }
+
     .nav-cta {
       background: var(--accent);
       color: #ffffff !important;
-      padding: 8px 16px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 9px 16px;
       border-radius: 8px;
+      transition: background 0.15s ease;
     }
 
     .nav-cta:hover {
@@ -121,7 +219,7 @@
 
     .hero {
       background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
-      padding: 68px 0 56px;
+      padding: 64px 0 54px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -153,7 +251,7 @@
       color: var(--muted);
       max-width: 700px;
       font-size: 1.08rem;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
     .hero-actions {
@@ -196,7 +294,7 @@
     }
 
     section {
-      padding: 60px 0;
+      padding: 58px 0;
       border-bottom: 1px solid var(--border);
     }
 
@@ -208,8 +306,50 @@
 
     .section-lead {
       color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 680px;
+    }
+
+    /* Akční banner na úklid společných prostor */
+    .promo-banner {
+      background: linear-gradient(135deg, #253036 0%, #1b2429 100%);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 24px 28px;
       margin-bottom: 28px;
-      max-width: 660px;
+      border-left: 6px solid var(--accent);
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .promo-kicker {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 5px;
+      margin-bottom: 8px;
+    }
+
+    .promo-banner h3 {
+      font-size: 1.28rem;
+      line-height: 1.3;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .promo-banner p {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+      max-width: 680px;
     }
 
     .grid {
@@ -277,24 +417,55 @@
       font-size: 0.92rem;
       text-align: center;
     }
+
+    @media (max-width: 720px) {
+      .nav-area {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
   </style>
 </head>
 <body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-promo">
+        <span class="topbar-tag">Akce</span>
+        <span>Úklid společných prostor se slevou – uděláme vám lepší cenovou nabídku, než kterou máte dosud!</span>
+      </div>
+      <div class="topbar-meta">
+        <span>Opava a okolí</span>
+        <a href="#akce-uklid">Nezávazná nabídka</a>
+      </div>
+    </div>
+  </div>
+
   <header>
     <div class="container nav">
-      <a class="brand" href="#" id="brandLink">
-        <img
-          src="logo.jpg"
-          alt="InFix logo"
-          onerror="this.style.display='none'; document.getElementById('brandLink').classList.add('no-img');"
-        />
-        <span class="brand-fallback">InFix</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#sluzby">Služby</a>
-        <a href="#proc-infix">Proč InFix</a>
-        <a href="#kontakt" class="nav-cta">Kontakt</a>
-      </nav>
+      <div class="brand-group">
+        <a class="brand" href="#" id="brandLink">
+          <img
+            src="logo.jpg"
+            alt="InFix logo"
+            onerror="this.style.display='none'; document.getElementById('brandLink').classList.add('no-img');"
+          />
+          <span class="brand-fallback">InFix</span>
+        </a>
+      </div>
+
+      <div class="nav-area">
+        <nav class="nav-links">
+          <a href="#sluzby">Služby</a>
+          <a href="#akce-uklid">Akce úklid SVJ</a>
+          <a href="#proc-infix">Proč InFix</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="nav-phone" href="tel:+420777032016">+420 777 032 016</a>
+          <a class="nav-cta" href="#kontakt">Poptat termín</a>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -309,13 +480,24 @@
         </p>
         <div class="hero-actions">
           <a class="btn" href="#kontakt">Domluvit termín / poptávku</a>
-          <a class="btn-secondary" href="tel:+420777032016">Zavolat: +420 777 032 016</a>
+          <a class="btn-secondary" href="#akce-uklid">Sleva na úklid společných prostor</a>
         </div>
       </div>
     </section>
 
     <section id="sluzby">
       <div class="container">
+        <div class="promo-banner" id="akce-uklid">
+          <div>
+            <span class="promo-kicker">Akce pro SVJ a bytové domy</span>
+            <h3>AKCE! Úklid společných prostor se slevou!</h3>
+            <p>
+              Uděláme vám lepší cenovou nabídku, než kterou máte dosud – ozvěte se a porovnáme stávající podmínky bez závazků.
+            </p>
+          </div>
+          <a class="btn" href="#kontakt">Získat lepší nabídku</a>
+        </div>
+
         <h2>Služby</h2>
         <p class="section-lead">Kompletní péče o běžné provozní opravy i čistotu společných částí domu.</p>
         <div class="grid">
@@ -330,7 +512,7 @@
             <h3>Úklid společných prostor SVJ</h3>
             <p>
               Pravidelný i jednorázový úklid chodeb, schodišť, vstupů a sklepních prostor
-              bytových domů s důrazem na čistotu a dochvilnost.
+              bytových domů s důrazem na čistotu, dochvilnost a výhodnější cenovou nabídku.
             </p>
           </div>
           <div class="card">

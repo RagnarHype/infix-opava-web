@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infix-opava.cz/sitemap.xml
